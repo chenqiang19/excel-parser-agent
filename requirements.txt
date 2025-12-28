@@ -1,0 +1,28 @@
+# 核心依赖
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+
+# Excel 处理
+openpyxl>=3.1.0
+pandas>=2.0.0
+xlrd>=2.0.1
+
+# 数据库
+pymysql>=1.1.0
+sqlalchemy>=2.0.0
+
+# 工具库
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# 日志和工具
+loguru>=0.7.0
+pypinyin>=0.50.0  # 中文转拼音
+
+# API 服务（可选）
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
